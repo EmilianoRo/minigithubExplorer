@@ -1,0 +1,23 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+}
+input{
+    border: none;
+    border-radius: 15px;
+    width: 260px;
+}
+img {
+    width: 25px;
+    height: 25px;
+}
+.searbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+    border:1px solid black;
+    width: 300px;
+    border-radius: 15px;
+}
